@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 50px auto;
+    padding: 0 15px;
+    background: #470e6c;
+    max-width: 800px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 4em;
+    color: #d8b4fe;
+}
+
+.post-a{
+    text-decoration:none;
+    display:block;
+}
+
+/* post background animation setup */
+.post{
+    background-size:200% 100%;
+    background: linear-gradient(145deg, #3c0a5a, #200033) left;
+    padding:18px;
+    margin-bottom:22px;
+    border-radius:10px;
+    border:1px solid #7e22ce;
+    box-shadow:0 0 15px rgba(168,85,247,0.4);
+    transition: background-position 0.4s ease, transform 0.15s ease;
+}
+
+/* sliding dark effect */
+.post-a:hover .post{
+    background-position:right;
+    transform:scale(1.01);
+}
+
+.post:hover {
+    background: linear-gradient(145deg, #200033, #3c0a5a);
+}
+
+.post-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.post-title a {
+    text-decoration: none;
+    color: rgb(242, 222, 253);
+}
+
+a.fill-div {
+    display: block;
+    height: 100%;
+    width: 100%;
+    text-decoration: none;
+}
+
+.post-title a:hover {
+    font-size: 1.02em;
+}
+
+.post-metadata {
+    color: #c4b5fd;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.post-content {
+    color: #e6d6f8;
+    margin-top: 20px;
+    font-size: 1.1em;
+    background: linear-gradient(145deg, #3c0a5a, #200033);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 25px;
+    border: 1px solid #7e22ce;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+}
+
+a {
+    color: #d8b4fe;
+}
+
+a:hover {
+    color: #f2d4fd;
+}
+
+#back-btn {
+    color: #d8b4fe;
+    text-decoration: none;
+    background: linear-gradient(145deg, #3c0a5a, #200033);
+    transition: background 0.5s ease-in;
+    border: 1px solid #7738b1;
+    padding: 7px;
+    border-radius: 13px;
+}
+
+#back-btn:hover {
+    color: #decfef;
+    text-shadow: 0 0 1px #ffffff;
+    background: linear-gradient(145deg, #200033, #3c0a5a);
+    border: 1px solid #7738b1;
+    padding: 7px;
+    border-radius: 13px;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    background-image:
+            linear-gradient(120deg, transparent 48%, rgba(255,255,255,0.15) 50%, transparent 53%),
+            linear-gradient(60deg, transparent 48%, rgba(255,255,255,0.1) 50%, transparent 53%),
+            linear-gradient(30deg, transparent 49%, rgba(255,255,255,0.1) 50%, transparent 53%);
+    opacity:0.3;
+    pointer-events:none;
+}
+
+footer {
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    justify-content: center;
+    justify-self: center;
+    color: #c4b5fd;
+    background: #200033;
+    width: 100%;
+    padding: 10px 0 10px 0;
+
+}
+
